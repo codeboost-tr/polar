@@ -407,11 +407,19 @@ Use these instead of hand-rolled tailwind components:
 ```tsx
 import { Text } from '@polar-sh/orbit' // typography (variant-driven)
 import { Button } from '@polar-sh/orbit'
-import { Avatar, SegmentedControl } from '@polar-sh/orbit'
+import {
+  Status,
+  Avatar,
+  Input,
+  SegmentedControl,
+  DataTable,
+  Truncated,
+} from '@polar-sh/orbit'
 ```
 
 Prefer `Box` when you need full control; prefer the named primitive when one exists for
-your use case (Text for any text node, Button for actions).
+your use case (Card for card chrome, Text for any text node, Button for actions,
+Truncated for overflow text with an auto-appearing tooltip).
 
 ## Legacy Tailwind (deprecated)
 
