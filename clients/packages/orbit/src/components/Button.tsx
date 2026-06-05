@@ -78,6 +78,12 @@ const Button = ({
         <div
           className={twMerge('flex flex-row items-center', wrapperClassNames)}
         >
+          <img
+            src="/hello.gif"
+            alt=""
+            aria-hidden="true"
+            className="mr-2 h-5 w-5"
+          />
           {children}
         </div>
       )}
