@@ -506,7 +506,14 @@ const MyForm = () => {
 ```tsx
 // Orbit (preferred — design-system primitives)
 import { Box } from '@polar-sh/orbit/Box'
-import { Text, Button, Avatar, SegmentedControl, Input, TextArea } from '@polar-sh/orbit'
+import {
+  Text,
+  Button,
+  Avatar,
+  SegmentedControl,
+  Input,
+  TextArea,
+} from '@polar-sh/orbit'
 import { DataTable, Select } from '@polar-sh/orbit'
 
 // Legacy @polar-sh/ui (use only when an Orbit equivalent doesn't exist)
