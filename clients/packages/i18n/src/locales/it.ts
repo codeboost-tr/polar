@@ -279,6 +279,7 @@ export default {
     downloadables: 'File scaricabili',
     meter_credit: 'Crediti a consumo',
     feature_flag: 'Feature flag',
+    slack_shared_channel: 'Canale condiviso Slack',
   },
   ordinal: {
     zero: '°',
