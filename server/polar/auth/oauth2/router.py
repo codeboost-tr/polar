@@ -41,7 +41,7 @@ def _set_state_cookie(
         path="/",
         httponly=True,
         secure=not is_localhost(request),
-        samesite="lax",
+        samesite="none",
         expires=expires_at,
     )
 
